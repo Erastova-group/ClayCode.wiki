@@ -19,7 +19,7 @@ Here you will find:
  
 ### [Output files](https://github.com/Erastova-group/ClayCode/wiki/Output-files)
 
-### Modules:
+### Modules
 - [ClayCode.builder](https://github.com/Erastova-group/ClayCode/wiki/ClayCode.builder)
 - <del>siminp</del> not currently available
 - <del>analysis</del> not currently available
@@ -27,7 +27,7 @@ Here you will find:
 - <del>check</del> not currently available
 - <del>edit</del> not currently available
   
-### [Examples:](https://github.com/Erastova-group/ClayCode/wiki/Examples)
+### [Examples](https://github.com/Erastova-group/ClayCode/wiki/Examples)
 - MMT
 - KAO
 - ILL
