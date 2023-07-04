@@ -2,29 +2,39 @@
 
 <img src="https://github.com/Erastova-group/ClayCode/blob/main/ClayCode_Logo1.png" alt="Logo" width="200"/>
 
-## Quick Start
+by Hannah Pollak, Matteo Degiacomi, Valentina Erastova
+
+University of Edinburgh, 2023
+
+***
+
+Here you will find:
+
+[Quick Start](https://github.com/Erastova-group/ClayCode/wiki/Quick-Start)
 
 
-## Input files
-* ### Clay compositions CSV file 
-* ### System specifications YAML file
+Input files
+* Clay compositions [CSV file](https://github.com/Erastova-group/ClayCode/wiki/CSV-file)
+* System specifications [YAML file](https://github.com/Erastova-group/ClayCode/wiki/YAML-file)
  
-## Output files
+[Output files](https://github.com/Erastova-group/ClayCode/wiki/Output-files)
 
-## Modules
-* builder
-* <del>siminp</del>
-* <del>analysis</del>
-* <del>plot</del>
-* <del>check</del>
-* <del>edit</del>
+Modules
+* [ClayCode.builder](https://github.com/Erastova-group/ClayCode/wiki/ClayCode.builder)
+* <del>siminp</del> not currently available
+* <del>analysis</del> not currently available
+* <del>plot</del> not currently available
+* <del>check</del> not currently available
+* <del>edit</del> not currently available
   
-## Examples
+[Examples:](https://github.com/Erastova-group/ClayCode/wiki/Examples)
 * MMT
 * KAO
 * ILL
 * Nau
 * LDH
 
-## Report bugs
+Please report bugs via [issues](https://github.com/Erastova-group/ClayCode/issues),
+give suggestions for future improvements and new features,
+and contribute via [pull requests](https://github.com/Erastova-group/ClayCode/pulls)
 
