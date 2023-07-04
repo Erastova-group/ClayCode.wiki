@@ -1,3 +1,5 @@
+[HOME](https://github.com/Erastova-group/ClayCode/wiki)
+
 [Quick Start](https://github.com/Erastova-group/ClayCode/wiki/Quick-Start)
 
 Modules:
