@@ -1,6 +1,7 @@
-Pages:
-
 [Quick Start](https://github.com/Erastova-group/ClayCode/wiki/Quick-Start)
+
+Modules:
+* [builder](https://github.com/Erastova-group/ClayCode/wiki/ClayCode.builder)
 
 Input files:
 * [CSV files](https://github.com/Erastova-group/ClayCode/wiki/CSV-file)
@@ -8,5 +9,3 @@ Input files:
  
 [Output Files](https://github.com/Erastova-group/ClayCode/wiki/Output-files)
 
-Modules
-* [builder](https://github.com/Erastova-group/ClayCode/wiki/ClayCode.builder)
