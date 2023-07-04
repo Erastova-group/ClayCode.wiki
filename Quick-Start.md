@@ -5,6 +5,8 @@ Install pipx: Follow the [Installation guide](https://pypa.github.io/pipx/instal
 Install Gromacs: Follow the [Current Gromacs installation guide](https://manual.gromacs.org/current/install-guide/index.html)
 Install ClayCode:
 
+```
   gh repo clone Erastova-group/ClayCode
   cd ClayCode
   bash install.sh
+```
