@@ -1,1 +1,13 @@
-This is the wiki page for ClayCode and will include tutorials
+**Welcome to ClayCode wiki!**
+
+## Quick Start
+
+
+## Input files
+* ### CSV
+* ### YAML
+ 
+
+## Output files
+
+## Examples
