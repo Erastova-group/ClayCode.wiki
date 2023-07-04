@@ -38,3 +38,9 @@ Please report bugs via [issues](https://github.com/Erastova-group/ClayCode/issue
 give suggestions for future improvements and new features,
 and contribute via [pull requests](https://github.com/Erastova-group/ClayCode/pulls)
 
+***
+This work has been carried out with the support of UoE Chancellor's Fellowship for VE and EPSRC DTP for HP.
+
+Please cite as: 
+ 
+HP, MTD, VE "ClayCode: setting up clay structures from simulation in Gromacs", DOI: XXX
